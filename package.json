@@ -1,0 +1,16 @@
+{
+  "name": "slack-bolt-http",
+  "version": "1.0.0",
+  "description": "Slack app built with Bolt in HTTP mode, with no always-on server. Scales to zero on Gregale.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "@slack/bolt": "5.1.0"
+  }
+}
