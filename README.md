@@ -101,6 +101,8 @@ The walkthrough, with how AWS Lambda, Render and Heroku handle Slack's
   a Discord slash-command bot on an Interactions Endpoint URL.
 - [telegram-bot-webhook](https://github.com/gregale-dev/telegram-bot-webhook):
   a Telegram bot on webhooks, in Python with FastAPI.
+- [whatsapp-cloud-api-webhook](https://github.com/gregale-dev/whatsapp-cloud-api-webhook):
+  a WhatsApp bot on Meta's Cloud API, in Python with FastAPI.
 
 ## Using a coding agent
 
